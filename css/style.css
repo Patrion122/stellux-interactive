@@ -896,13 +896,6 @@ main {
   color: var(--accent);
 }
 
-.building-strip-featured .building-milestone {
-  gap: 0.45rem;
-  margin-top: 0.15rem;
-  padding-top: 0.95rem;
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
-}
-
 .building-banner {
   grid-column: 1 / -1;
   display: block;
@@ -997,98 +990,6 @@ main {
   flex-direction: column;
   align-items: stretch;
   gap: 0.75rem;
-}
-
-.building-milestone {
-  display: flex;
-  flex-direction: column;
-  gap: 0.55rem;
-}
-
-.building-milestone-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.75rem;
-}
-
-.building-milestone-title {
-  display: flex;
-  align-items: baseline;
-  flex-wrap: wrap;
-  gap: 0.45rem;
-  min-width: 0;
-}
-
-.building-milestone-tag {
-  font-family: var(--mono);
-  font-size: 0.62rem;
-  font-weight: 500;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--text-dim);
-}
-
-.building-milestone-phase {
-  font-size: 0.88rem;
-  font-weight: 600;
-  letter-spacing: -0.01em;
-  color: var(--accent);
-}
-
-.building-milestone-pct {
-  font-family: var(--mono);
-  font-size: 0.68rem;
-  font-weight: 500;
-  letter-spacing: 0.06em;
-  color: var(--text-muted);
-  white-space: nowrap;
-}
-
-.building-milestone-track {
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 0.28rem;
-}
-
-.building-milestone-track span {
-  display: block;
-  height: 3px;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.08);
-}
-
-.building-milestone-track .is-done {
-  background: rgba(240, 180, 41, 0.38);
-}
-
-.building-milestone-track .is-current {
-  background: linear-gradient(90deg, var(--accent), #e8c060);
-  box-shadow: 0 0 10px rgba(240, 180, 41, 0.35);
-}
-
-.building-milestone-labels {
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 0.28rem;
-}
-
-.building-milestone-labels span {
-  font-family: var(--mono);
-  font-size: 0.62rem;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  text-align: center;
-  color: var(--text-dim);
-  line-height: 1.2;
-}
-
-.building-milestone-labels .is-done {
-  color: var(--text-muted);
-}
-
-.building-milestone-labels .is-current {
-  color: var(--accent);
 }
 
 .building-steam-cta {
