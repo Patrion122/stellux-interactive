@@ -1465,6 +1465,14 @@ main {
   color: var(--text-dim);
 }
 
+.footer-legal {
+  margin-top: 0.35rem;
+  max-width: 36rem;
+  font-size: 0.72rem;
+  line-height: 1.55;
+  color: var(--text-dim);
+}
+
 .footer-nav a[aria-current="page"] {
   color: var(--text-muted);
 }
