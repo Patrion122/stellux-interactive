@@ -25,7 +25,7 @@
   <link rel="preload" href="assets/fonts/cabinet-grotesk-800.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="assets/fonts/satoshi-400.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="assets/media/left-left-left/banner.webp?v=20261001f" as="image" />
-  <link rel="stylesheet" href="css/style.css?v=20261203a" />
+  <link rel="stylesheet" href="css/home.css?v=20261210a" />
 
   <script type="application/ld+json">
   {
@@ -93,272 +93,190 @@
   </script>
 </head>
 <body>
-  <a class="skip-link" href="#top">Skip to content</a>
-  <canvas id="stars" aria-hidden="true"></canvas>
-
-  <header class="site-header">
-    <a class="logo" href="#top" aria-label="Stellux Interactive home">
-      <img
-        src="assets/icons/logo-64.webp"
-        srcset="assets/icons/logo-64.webp 1x, assets/icons/logo-128.webp 2x"
-        alt=""
-        class="logo-img"
-        width="34"
-        height="34"
-        fetchpriority="low"
-        decoding="async"
-      />
-      <span class="logo-wordmark">Stellux Interactive</span>
-    </a>
-    <nav class="nav" aria-label="Primary">
-      <a href="#about">About</a>
-      <a href="#games">Games</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
+  <header class="bar">
+    <div class="wrap bar-in">
+      <a class="brand" href="#top" aria-label="Stellux Interactive home">
+        <img src="assets/icons/stellux-planet.png" alt="" width="42" height="25" />
+        <span>Stellux Interactive</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#game">Games</a>
+        <a href="#studio">Studio</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-cta" href="https://store.steampowered.com/app/5362020/Left_Left_LEFT/" target="_blank" rel="noopener noreferrer">Wishlist on Steam</a>
+      </nav>
+      <button class="menu" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
   </header>
 
   <main id="top">
+    <!-- Hero: the studio -->
     <section class="hero">
-      <div class="hero-glow" aria-hidden="true"></div>
-      <div class="hero-layout-centered">
-        <div class="hero-content">
-          <p class="eyebrow">Game Development Studio</p>
-          <h1>Games with weight.<br /><span class="hero-line">Mechanics with intent.</span></h1>
-          <p class="hero-lead">
-            Independent studio. High-friction multiplayer chaos to atmospheric singleplayer design.
+      <canvas id="stars" aria-hidden="true"></canvas>
+      <div class="wrap hero-in">
+        <div class="hero-copy">
+          <p class="kicker">Independent game studio · Czech Republic</p>
+          <h1><span class="l1">Games with weight.</span><br /><span class="l2">Mechanics with intent.</span></h1>
+          <p class="hero-lead">We build systems-driven games around game feel: tactile feedback, deliberate mechanics, no filler.</p>
+          <a class="now" href="#game">
+            <img src="assets/icons/left-left-left-96.webp" alt="" width="44" height="44" />
+            <span class="now-text"><small>Now in development · 400K+ wishlists</small>Left! Left! LEFT!</span>
+            <span class="now-arrow" aria-hidden="true">↓</span>
+          </a>
+        </div>
+        <img class="hero-emblem" src="assets/icons/stellux-emblem.webp" alt="Stellux Interactive emblem" width="420" height="420" />
+      </div>
+    </section>
+
+    <!-- Featured game: full-width paper band in the key art's own colour -->
+    <section class="feature" id="game">
+      <button class="feature-art" type="button" data-gallery="left-left-left" data-start="trailer" aria-label="Watch the Left! Left! LEFT! trailer">
+        <img src="assets/media/left-left-left/banner.webp?v=20261001f" alt="Left! Left! LEFT! key art: a red rally hatchback kicking up gravel with two drivers inside" width="2080" height="640" />
+        <span class="play"><span class="play-icon" aria-hidden="true"></span>Watch trailer</span>
+      </button>
+
+      <div class="wrap feature-body">
+        <div class="feature-main">
+          <p class="status"><i aria-hidden="true"></i>In development · PC</p>
+          <h2>Wrong turn.<br />Every time.</h2>
+          <p class="feature-desc">A two-player co-op rally game built around shared panic and bad communication. One of you fights the wheel. The other has the map and scrambles to call the turns in time.</p>
+        </div>
+
+        <div class="feature-side">
+          <p class="wishlists"><strong data-count="400">400K+</strong><span>players have it on their<br />Steam wishlist</span></p>
+          <a class="btn btn-red" href="https://store.steampowered.com/app/5362020/Left_Left_LEFT/" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.8" /><circle cx="8.2" cy="14.8" r="2.1" fill="currentColor" /><circle cx="15.4" cy="9.2" r="2.8" fill="none" stroke="currentColor" stroke-width="1.8" /><path d="M9.6 13.6 14 10.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" /></svg>
+            Wishlist on Steam
+          </a>
+          <dl class="facts">
+            <div><dt>Players</dt><dd>2, asymmetric co-op</dd></div>
+            <div><dt>Platform</dt><dd>PC · Steam</dd></div>
+          </dl>
+          <p class="follow">
+            Follow the dev on
+            <a href="https://discord.gg/GhRrPeMHM" target="_blank" rel="noopener noreferrer">Discord</a>,
+            <a href="https://www.tiktok.com/@leftleftleftgame" target="_blank" rel="noopener noreferrer">TikTok</a> and
+            <a href="https://www.instagram.com/leftleftleftgame/reels/" target="_blank" rel="noopener noreferrer">Instagram</a>.
+            Support it on <a href="https://ko-fi.com/leftleftleftgame" target="_blank" rel="noopener noreferrer">Ko-fi</a>.
           </p>
-          <div class="hero-actions">
-            <a href="#games" class="btn btn-primary">View Games</a>
-            <a href="#about" class="btn btn-purple">About</a>
-          </div>
         </div>
       </div>
-      <a href="#about" class="hero-scroll" aria-label="Scroll down">
-        <span class="hero-scroll-line" aria-hidden="true"></span>
-        <span class="hero-scroll-text">Scroll</span>
-      </a>
-    </section>
 
-    <section id="about" class="section about">
-      <div class="about-grid">
-        <div class="about-copy">
-          <div class="section-header">
-            <span class="section-tag">About</span>
-            <h2>We build games that feel great.</h2>
-          </div>
-          <div class="about-text">
-            <p>
-              Stellux Interactive is an independent game studio based in the Czech Republic. We build systems-driven games defined by heavy game feel, tactile feedback, and deliberate mechanics — without filler.
-            </p>
-            <p>
-              Currently developing <em>Left! Left! LEFT!</em> — an asymmetric co-op rally game about shared panic, bad communication, and zero margin for error.
-            </p>
-            <div class="about-links">
-              <a href="https://www.instagram.com/stelluxinteractive/" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer">Instagram</a>
-              <a href="https://stelluxinteractive.itch.io" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer">itch.io</a>
-              <a href="mailto:contact@stelluxinteractive.com" class="btn btn-ghost btn-sm">Email</a>
-            </div>
-          </div>
-        </div>
-        <aside class="studio-emblem" aria-label="Stellux Interactive studio mark">
-          <img
-            class="studio-emblem-mark"
-            src="assets/icons/stellux-emblem.webp"
-            alt=""
-            width="200"
-            height="200"
-            decoding="async"
-          />
-          <p class="studio-emblem-meta">EST. 2024 · CZECH REPUBLIC</p>
-        </aside>
-      </div>
-    </section>
-
-    <section class="section projects">
-      <div class="section-header" id="games">
-        <span class="section-tag">Games</span>
-        <h2>In development</h2>
-        <p class="section-desc">Work-in-progress build, trailer, and progress updates.</p>
-      </div>
-
-      <aside class="building-strip building-strip-featured" id="next-game">
-        <button class="building-banner" type="button" data-gallery="left-left-left" data-start="trailer" aria-label="Watch trailer: Left! Left! LEFT!">
-          <img src="assets/media/left-left-left/banner.webp?v=20261001f" alt="" width="2080" height="640" fetchpriority="high" decoding="async" />
+      <div class="wrap shots">
+        <button class="shot" type="button" data-gallery="left-left-left" data-start="2" aria-label="Open screenshot: forest road">
+          <img src="assets/media/left-left-left/02-card.webp" alt="First-person drive down a forest road" width="960" height="540" loading="lazy" decoding="async" />
         </button>
-        <div class="building-panel">
-          <div class="building-head">
-            <img class="building-icon" src="assets/icons/left-left-left-96.webp" alt="" width="48" height="48" />
-            <div class="building-head-copy">
-              <div class="building-badges">
-                <span class="platform-badge badge-flagship">In Development</span>
-                <span class="platform-badge badge-coop">Co-op Rally</span>
-              </div>
-              <h3>Left! Left! LEFT!</h3>
-              <p class="building-tagline">Wrong turn. Every time.</p>
-            </div>
-          </div>
-          <p class="building-lead">Still in development — two-player co-op rally panic where one drives and one calls the turns.</p>
-          <div class="building-actions">
-            <a class="building-steam-cta" href="https://store.steampowered.com/app/5362020/Left_Left_LEFT/" target="_blank" rel="noopener noreferrer">
-              <svg class="building-steam-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.6"/>
-                <circle cx="8.2" cy="14.8" r="2.2" fill="currentColor"/>
-                <circle cx="15.4" cy="9.2" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/>
-                <path d="M9.6 13.6 14 10.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
-              </svg>
-              Wishlist on Steam
-            </a>
-            <div class="building-secondary">
-              <button class="building-trailer-btn" type="button" data-gallery="left-left-left" data-start="trailer">Watch trailer</button>
-              <div class="building-socials" aria-label="Left! Left! LEFT! links">
-                <a class="building-social-icon" href="https://discord.gg/GhRrPeMHM" target="_blank" rel="noopener noreferrer" aria-label="Discord">
-                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M19.3 5.2A17.4 17.4 0 0 0 15 4l-.3.6c1.5.4 2.8 1 4 1.8A14.7 14.7 0 0 0 8.3 4l-.3-.6A17.4 17.4 0 0 0 4.7 5.2C1.8 9.5 1 13.7 1.3 17.8A17.6 17.6 0 0 0 6.7 20l.7-1c-.8-.3-1.5-.7-2.2-1.1l.5-.4c2 .9 4.1 1.4 6.3 1.4s4.3-.5 6.3-1.4l.5.4c-.7.4-1.4.8-2.2 1.1l.7 1a17.6 17.6 0 0 0 5.4-2.2c.4-4.8-.7-8.9-3.4-12.7zM8.7 14.9c-.9 0-1.7-.8-1.7-1.8s.7-1.8 1.7-1.8 1.7.8 1.7 1.8-.8 1.8-1.7 1.8zm6.6 0c-.9 0-1.7-.8-1.7-1.8s.7-1.8 1.7-1.8 1.7.8 1.7 1.8-.8 1.8-1.7 1.8z"/></svg>
-                </a>
-                <a class="building-social-icon" href="https://ko-fi.com/leftleftleftgame" target="_blank" rel="noopener noreferrer" aria-label="Support on Ko-fi">
-                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M23 7.5h-2.2V6c0-1.1-.9-2-2-2H2.5C1.1 4 0 5.1 0 6.5v5.2C0 15.4 2.6 18 5.8 18H7v.8c0 1.7 1.3 3.2 3 3.2h4c1.7 0 3-1.4 3-3.2V18h1.2c3.2 0 5.8-2.6 5.8-5.8V9.5c0-1.1-.9-2-2-2zM5.8 15.5C4 15.5 2.5 14 2.5 12.2V6.5c0-.3.2-.5.5-.5h14.8c.3 0 .5.2.5.5v5.7c0 1.8-1.5 3.3-3.3 3.3H5.8zm11.2 3.3c0 .6-.4 1.2-1 1.2h-4c-.6 0-1-.5-1-1.2V18h6v.8zm4.5-5.6c0 2.1-1.7 3.8-3.8 3.8H18v-2.3h.5c.8 0 1.5-.7 1.5-1.5V9.5h1.5v3.7z"/></svg>
-                </a>
-                <a class="building-social-icon" href="https://www.instagram.com/leftleftleftgame/reels/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 3h8a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V8a5 5 0 0 1 5-5zm8 1.8H8A3.2 3.2 0 0 0 4.8 8v8A3.2 3.2 0 0 0 8 19.2h8a3.2 3.2 0 0 0 3.2-3.2V8A3.2 3.2 0 0 0 16 4.8zM12 8.2A3.8 3.8 0 1 1 8.2 12 3.8 3.8 0 0 1 12 8.2zm0 1.7A2.1 2.1 0 1 0 14.1 12 2.1 2.1 0 0 0 12 9.9zm4.35-3.15a1.05 1.05 0 1 1-1.05 1.05 1.05 1.05 0 0 1 1.05-1.05z"/></svg>
-                </a>
-                <a class="building-social-icon" href="https://www.tiktok.com/@leftleftleftgame" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
-                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14.5 3c.4 2.4 1.7 4.1 4 4.6v2.5c-1.4 0-2.7-.4-4-1.2v6.4c0 3.4-2.6 6.2-6.1 6.2S2.2 18.7 2.2 15.3c0-3.3 2.5-6 5.8-6.2v2.6c-1.6.2-2.8 1.6-2.8 3.3 0 1.8 1.5 3.3 3.3 3.3s3.2-1.5 3.2-3.4V3h2.8z"/></svg>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </aside>
+        <button class="shot" type="button" data-gallery="left-left-left" data-start="1" aria-label="Open screenshot: co-driver with map">
+          <img src="assets/media/left-left-left/01-card.webp" alt="Co-driver holding the route map" width="960" height="540" loading="lazy" decoding="async" />
+        </button>
+        <button class="shot" type="button" data-gallery="left-left-left" data-start="3" aria-label="Open screenshot: mud on windshield">
+          <img src="assets/media/left-left-left/03-card.webp" alt="Mud on the windshield after clipping a bank" width="960" height="540" loading="lazy" decoding="async" />
+        </button>
+        <button class="shot" type="button" data-gallery="left-left-left" data-start="5" aria-label="Open screenshot: sliding toward a wall">
+          <img src="assets/media/left-left-left/05-card.webp" alt="Sliding toward a dirt wall" width="960" height="540" loading="lazy" decoding="async" />
+        </button>
+      </div>
+    </section>
 
-      <div class="section-header games-released-header">
-        <h2>Playable now</h2>
-        <p class="section-desc">Arcade and combat titles you can download on itch.io.</p>
+    <!-- Earlier games -->
+    <section class="section wrap" id="games">
+      <div class="section-head">
+        <h2>Play our earlier games</h2>
+        <p>Free on itch.io.</p>
       </div>
 
-      <div class="project-grid project-grid-games">
-        <article class="project-card" id="trisector" data-reveal>
-          <button class="card-media" type="button" data-gallery="trisector" aria-label="View screenshots: Trisector">
-            <img src="assets/media/trisector/02-card.webp" alt="" class="card-media-img" width="800" height="450" loading="lazy" decoding="async" />
-            <img src="assets/icons/trisector-96.webp" alt="" class="card-media-icon" width="48" height="48" loading="lazy" decoding="async" />
+      <div class="games">
+        <article class="game">
+          <button class="game-shot" type="button" data-gallery="trisector" aria-label="Open Trisector screenshots">
+            <img src="assets/media/trisector/02-card.webp" alt="Trisector: a yellow triangle dodging red squares" width="800" height="450" loading="lazy" decoding="async" />
           </button>
-          <div class="card-body">
-            <div class="card-top card-top-badges">
-              <span class="card-badge">Game</span>
+          <div class="game-body">
+            <img class="game-icon" src="assets/icons/trisector-96.webp" alt="" width="52" height="52" loading="lazy" />
+            <div>
+              <h3>Trisector</h3>
+              <p class="game-meta">Arcade shooter · Android</p>
             </div>
-            <h3><a href="https://stelluxinteractive.itch.io/trisector" target="_blank" rel="noopener noreferrer">Trisector</a></h3>
-            <p>
-              Destroy enemies, upgrade your triangle, and chase high scores in this
-              arcade wave-survival shooter.
-            </p>
-            <p class="card-meta">Free · Android</p>
-            <ul class="card-tags">
-              <li>Arcade</li>
-              <li>Android</li>
-              <li>Upgrades</li>
-            </ul>
-            <div class="card-actions">
-              <a class="card-cta" href="https://stelluxinteractive.itch.io/trisector" target="_blank" rel="noopener noreferrer">Download free</a>
-              <button class="card-cta-secondary" type="button" data-gallery="trisector" data-start="trailer">Watch trailer</button>
-            </div>
+          </div>
+          <p class="game-desc">Destroy enemy waves, upgrade your triangle and chase high scores in a fast geometric survival shooter.</p>
+          <div class="game-links">
+            <a href="https://stelluxinteractive.itch.io/trisector" target="_blank" rel="noopener noreferrer">Download free ↗</a>
+            <button type="button" data-gallery="trisector" data-start="trailer">Watch trailer</button>
           </div>
         </article>
 
-        <article class="project-card" id="swiftkill" data-reveal>
-          <button class="card-media" type="button" data-gallery="swiftkill" aria-label="View screenshots: SWIFTKILL">
-            <img src="assets/media/swiftkill/01-card.webp" alt="" class="card-media-img" width="800" height="450" loading="lazy" decoding="async" />
-            <img src="assets/icons/swiftkill-96.webp" alt="" class="card-media-icon" width="48" height="48" loading="lazy" decoding="async" />
+        <article class="game">
+          <button class="game-shot" type="button" data-gallery="swiftkill" aria-label="Open SWIFTKILL screenshots">
+            <img src="assets/media/swiftkill/01-card.webp" alt="SWIFTKILL: a blade slash across a grid-lined sci-fi arena" width="800" height="450" loading="lazy" decoding="async" />
           </button>
-          <div class="card-body">
-            <div class="card-top card-top-badges">
-              <span class="card-badge">Prototype</span>
+          <div class="game-body">
+            <img class="game-icon" src="assets/icons/swiftkill-96.webp" alt="" width="52" height="52" loading="lazy" />
+            <div>
+              <h3>SWIFTKILL</h3>
+              <p class="game-meta">Action prototype · PC</p>
             </div>
-            <h3><a href="https://stelluxinteractive.itch.io/swiftkill-prototype" target="_blank" rel="noopener noreferrer">SWIFTKILL</a></h3>
-            <p>
-              One-hit-one-kill combat in a minimalist sci-fi arena. Master speed,
-              precision, and fluid movement.
-            </p>
-            <p class="card-meta">Free prototype</p>
-            <ul class="card-tags">
-              <li>Combat</li>
-              <li>Speedrun</li>
-              <li>One-Hit Kill</li>
-            </ul>
-            <div class="card-actions">
-              <a class="card-cta" href="https://stelluxinteractive.itch.io/swiftkill-prototype" target="_blank" rel="noopener noreferrer">Download prototype</a>
-              <button class="card-cta-secondary" type="button" data-gallery="swiftkill" data-start="trailer">Watch trailer</button>
-            </div>
+          </div>
+          <p class="game-desc">One hit, one kill, in a minimalist sci-fi arena. Built to test momentum, split-second precision and pure speed.</p>
+          <div class="game-links">
+            <a href="https://stelluxinteractive.itch.io/swiftkill-prototype" target="_blank" rel="noopener noreferrer">Download prototype ↗</a>
+            <button type="button" data-gallery="swiftkill" data-start="trailer">Watch trailer</button>
           </div>
         </article>
       </div>
     </section>
 
-    <section id="contact" class="section contact">
-      <div class="contact-card" data-reveal>
-        <span class="section-tag">Contact</span>
-        <h2>Let's talk</h2>
-        <p>
-          Press, a playtest, or a collaboration? Reach out —
-          every message gets a reply.
-        </p>
-        <a href="mailto:contact@stelluxinteractive.com" class="btn btn-primary btn-large">
-          contact@stelluxinteractive.com
-        </a>
-        <div class="contact-links">
-          <a href="https://www.instagram.com/stelluxinteractive/" target="_blank" rel="noopener noreferrer">
-            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false">
-              <path fill="currentColor" d="M8 3h8a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V8a5 5 0 0 1 5-5zm8 1.8H8A3.2 3.2 0 0 0 4.8 8v8A3.2 3.2 0 0 0 8 19.2h8a3.2 3.2 0 0 0 3.2-3.2V8A3.2 3.2 0 0 0 16 4.8zM12 8.2A3.8 3.8 0 1 1 8.2 12 3.8 3.8 0 0 1 12 8.2zm0 1.7A2.1 2.1 0 1 0 14.1 12 2.1 2.1 0 0 0 12 9.9zm4.35-3.15a1.05 1.05 0 1 1-1.05 1.05 1.05 0 0 1 1.05-1.05z"/>
-            </svg>
-            Instagram
-          </a>
-          <a href="https://discord.gg/GhRrPeMHM" target="_blank" rel="noopener noreferrer">
-            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false">
-              <path fill="currentColor" d="M19.3 5.2A17.4 17.4 0 0 0 15 4l-.3.6c1.5.4 2.8 1 4 1.8A14.7 14.7 0 0 0 8.3 4l-.3-.6A17.4 17.4 0 0 0 4.7 5.2C1.8 9.5 1 13.7 1.3 17.8A17.6 17.6 0 0 0 6.7 20l.7-1c-.8-.3-1.5-.7-2.2-1.1l.5-.4c2 .9 4.1 1.4 6.3 1.4s4.3-.5 6.3-1.4l.5.4c-.7.4-1.4.8-2.2 1.1l.7 1a17.6 17.6 0 0 0 5.4-2.2c.4-4.8-.7-8.9-3.4-12.7zM8.7 14.9c-.9 0-1.7-.8-1.7-1.8s.7-1.8 1.7-1.8 1.7.8 1.7 1.8-.8 1.8-1.7 1.8zm6.6 0c-.9 0-1.7-.8-1.7-1.8s.7-1.8 1.7-1.8 1.7.8 1.7 1.8-.8 1.8-1.7 1.8z"/>
-            </svg>
-            Discord
-          </a>
-        </div>
+    <!-- Studio -->
+    <section class="section wrap studio" id="studio">
+      <h2>We build games that feel great.</h2>
+      <div class="studio-body">
+        <p>Stellux Interactive is an independent game studio based in the Czech Republic. We focus on systems-driven games defined by heavy game feel, tactile feedback and deliberate mechanics.</p>
+        <p>Right now our full focus is <em>Left! Left! LEFT!</em>, alongside small prototypes that let us test sharp ideas in the open.</p>
+        <dl class="studio-facts">
+          <div><dt>Founded</dt><dd>2024</dd></div>
+          <div><dt>Based in</dt><dd>Czech Republic</dd></div>
+          <div><dt>Games</dt><dd>3</dd></div>
+        </dl>
       </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section wrap contact" id="contact">
+      <h2>Let’s talk.</h2>
+      <p class="contact-lead">Press, playtest keys or a collaboration. Every message gets a reply.</p>
+      <a class="mail" href="mailto:contact@stelluxinteractive.com">
+        <span class="mail-addr">contact@stelluxinteractive.com</span>
+        <span class="mail-hint" data-copy-hint>Click to copy</span>
+      </a>
+      <ul class="channels">
+        <li><a href="https://store.steampowered.com/app/5362020/Left_Left_LEFT/" target="_blank" rel="noopener noreferrer">Steam</a></li>
+        <li><a href="https://discord.gg/GhRrPeMHM" target="_blank" rel="noopener noreferrer">Discord</a></li>
+        <li><a href="https://stelluxinteractive.itch.io" target="_blank" rel="noopener noreferrer">itch.io</a></li>
+        <li><a href="https://www.youtube.com/@stelluxinteractive" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+        <li><a href="https://www.instagram.com/stelluxinteractive/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+      </ul>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <a class="footer-brand" href="#top">Stellux Interactive</a>
-      <nav class="footer-nav" aria-label="Footer">
-        <a href="#about">About</a>
-        <a href="#games">Games</a>
-        <a href="#contact">Contact</a>
-        <span class="footer-sep" aria-hidden="true">·</span>
-        <a href="privacy.html">Privacy</a>
-        <a href="terms.html">Terms</a>
-        <span class="footer-sep" aria-hidden="true">·</span>
-        <a href="https://www.instagram.com/stelluxinteractive/" target="_blank" rel="noopener noreferrer">Instagram</a>
-        <a href="https://stelluxinteractive.itch.io" target="_blank" rel="noopener noreferrer">itch.io</a>
-        <a href="https://www.youtube.com/@stelluxinteractive" target="_blank" rel="noopener noreferrer">YouTube</a>
-        <a href="mailto:contact@stelluxinteractive.com">Email</a>
-      </nav>
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <p>© <span id="year"></span> Stellux Interactive s.r.o. · IČO 30266254 · Krajský soud v Českých Budějovicích, oddíl C, vložka 37175</p>
+      <p><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></p>
     </div>
-    <p class="footer-copy">© <span id="year"></span> Stellux Interactive s.r.o.</p>
-    <p class="footer-legal">
-      Stellux Interactive s.r.o. · IČO 30266254<br />
-      Krajský soud v Českých Budějovicích, oddíl C, vložka 37175
-    </p>
   </footer>
 
   <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-title">
     <div class="lightbox-inner">
-      <button type="button" class="lightbox-close" aria-label="Close gallery">Close</button>
-      <h2 id="lightbox-title" class="visually-hidden">Gallery</h2>
+      <div class="lightbox-bar">
+        <h2 id="lightbox-title" class="lightbox-title">Gallery</h2>
+        <p class="lightbox-caption"></p>
+        <button type="button" class="lightbox-close" aria-label="Close gallery">Close</button>
+      </div>
       <div class="lightbox-stage"></div>
-      <button type="button" class="lightbox-nav lightbox-prev" aria-label="Previous">Previous</button>
-      <button type="button" class="lightbox-nav lightbox-next" aria-label="Next">Next</button>
-      <p class="lightbox-caption"></p>
+      <button type="button" class="lightbox-nav lightbox-prev" aria-label="Previous">←</button>
+      <button type="button" class="lightbox-nav lightbox-next" aria-label="Next">→</button>
     </div>
   </dialog>
 
-  <script src="js/main.js?v=20261018h"></script>
+  <script src="js/home.js?v=20261210a"></script>
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "831b83116ac34b839e330c0381dafc59"}'></script>
 </body>
 </html>
