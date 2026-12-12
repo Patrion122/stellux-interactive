@@ -8,34 +8,27 @@
   <link rel="canonical" href="https://stelluxinteractive.com/terms.html" />
   <link rel="icon" href="favicon.ico" sizes="any" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-  <link rel="stylesheet" href="css/style.css?v=20261203a" />
+  <link rel="preload" href="assets/fonts/cabinet-grotesk-800.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/satoshi-400.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="css/home.css?v=20261213b" />
 </head>
-<body class="legal-body">
-  <a class="skip-link" href="#top">Skip to content</a>
-
-  <header class="site-header legal-header">
-    <a class="logo" href="/" aria-label="Stellux Interactive home">
-      <img
-        src="assets/icons/logo-64.webp"
-        srcset="assets/icons/logo-64.webp 1x, assets/icons/logo-128.webp 2x"
-        alt=""
-        class="logo-img"
-        width="34"
-        height="34"
-        decoding="async"
-      />
-      <span class="logo-wordmark">Stellux Interactive</span>
-    </a>
-    <nav class="legal-top-nav" aria-label="Legal">
-      <a href="privacy.html">Privacy</a>
-      <a href="terms.html" aria-current="page">Terms</a>
-      <a href="/">Home</a>
-    </nav>
+<body>
+  <header class="bar is-solid">
+    <div class="wrap bar-in">
+      <a class="brand" href="/" aria-label="Stellux Interactive home">
+        <img src="assets/icons/stellux-planet.png" alt="" width="42" height="25" />
+        <span>Stellux Interactive</span>
+      </a>
+      <a class="bar-link" href="/">← Back to site</a>
+    </div>
   </header>
 
-  <main id="top" class="legal-page">
-    <article class="legal-doc">
-      <p class="section-tag">Legal</p>
+  <main id="top">
+    <article class="wrap legal">
+      <nav class="legal-tabs" aria-label="Legal">
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html" aria-current="page">Terms</a>
+      </nav>
       <h1>Terms of Service</h1>
       <p class="legal-meta">Last updated: 3 December 2026</p>
 
@@ -134,21 +127,11 @@
     </article>
   </main>
 
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <a class="footer-brand" href="/">Stellux Interactive</a>
-      <nav class="footer-nav" aria-label="Footer">
-        <a href="privacy.html">Privacy</a>
-        <a href="terms.html" aria-current="page">Terms</a>
-        <span class="footer-sep" aria-hidden="true">·</span>
-        <a href="mailto:contact@stelluxinteractive.com">Email</a>
-      </nav>
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <p>© <span id="year"></span> Stellux Interactive s.r.o.</p>
+      <p><a href="privacy.html">Privacy</a><a href="terms.html" aria-current="page">Terms</a></p>
     </div>
-    <p class="footer-copy">© <span id="year"></span> Stellux Interactive s.r.o.</p>
-    <p class="footer-legal">
-      Stellux Interactive s.r.o. · IČO 30266254<br />
-      Krajský soud v Českých Budějovicích, oddíl C, vložka 37175
-    </p>
   </footer>
 
   <script>
