@@ -199,7 +199,12 @@ em { font-style: italic; }
   .hero-in { grid-template-columns: 1fr; }
   .hero-emblem { display: none; }
   .feature-art img { aspect-ratio: 2.1; object-fit: cover; }
-  .play { position: static; margin: -1rem 0 1.5rem var(--pad); }
+  /* Compact trailer pill below the art, clear of the logo */
+  .play { position: static; margin: 0.85rem 0 1.5rem var(--pad); gap: 0.5rem; padding: 0.45rem 0.95rem 0.45rem 0.45rem; font-size: 0.85rem; }
+  .play-icon { width: 1.4rem; height: 1.4rem; }
+  .play-icon::after { border-top-width: 0.28rem; border-bottom-width: 0.28rem; border-left-width: 0.45rem; }
+  /* Size the address to the column so it stays on one line */
+  .mail-addr { font-size: min(calc((100vw - 2 * var(--pad)) / 15.5), 3rem); }
   .feature-body, .studio, .games { grid-template-columns: 1fr; }
   .shots { grid-template-columns: 1fr 1fr; }
 }
