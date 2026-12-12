@@ -10,11 +10,10 @@
       trailer: "fmeGiWyVaEY",
       trailerPoster: M + "left-left-left/banner.webp?v=20261001f",
       images: [
-        { src: M + "left-left-left/01-full.webp", alt: "Co-driver holding the route map inside the car" },
-        { src: M + "left-left-left/02-full.webp", alt: "First-person drive down a forest road" },
-        { src: M + "left-left-left/03-full.webp", alt: "The car clips a dirt bank with wipers clearing mud" },
-        { src: M + "left-left-left/04-full.webp", alt: "High-speed run through the trees" },
-        { src: M + "left-left-left/05-full.webp", alt: "Sliding toward a dirt wall" },
+        { src: M + "left-left-left/01-full.webp?v=20261212", alt: "Both hands on the wheel on a forest road" },
+        { src: M + "left-left-left/02-full.webp?v=20261212", alt: "Co-driver holding the route map inside the car" },
+        { src: M + "left-left-left/03-full.webp?v=20261212", alt: "Mud splashing over the windshield with the wipers up" },
+        { src: M + "left-left-left/04-full.webp?v=20261212", alt: "Driver gripping the wheel with mud covering the windshield" },
       ],
     },
     trisector: {
