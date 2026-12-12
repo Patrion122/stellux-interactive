@@ -207,6 +207,34 @@
 
   const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+  // ── In-page links: scroll, then correct once the scroll settles ──
+  // Mobile Chrome can resize the viewport (address bar) mid-scroll and stop short.
+  const scrollPad = () => parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
+  const goTo = (target) => {
+    const offset = () => target.getBoundingClientRect().top - scrollPad();
+    const behavior = still ? "auto" : "smooth";
+    window.scrollTo({ top: window.scrollY + offset(), behavior });
+    let fixed = false;
+    const fix = () => {
+      if (fixed) return;
+      fixed = true;
+      if (Math.abs(offset()) > 2) window.scrollTo({ top: window.scrollY + offset(), behavior });
+    };
+    if ("onscrollend" in window) window.addEventListener("scrollend", fix, { once: true });
+    setTimeout(fix, 1200);
+  };
+  document.querySelectorAll('a[href^="#"]').forEach((a) => {
+    const id = a.getAttribute("href");
+    if (id.length < 2) return;
+    a.addEventListener("click", (e) => {
+      const target = document.querySelector(id);
+      if (!target) return;
+      e.preventDefault();
+      if (location.hash !== id) history.pushState(null, "", id);
+      goTo(target);
+    });
+  });
+
   // ── Starfield: drifts quietly, gentle parallax when you scroll ──
   const canvas = document.getElementById("stars");
   if (canvas) {
