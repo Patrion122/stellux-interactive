@@ -194,7 +194,7 @@ em { font-style: italic; }
   .nav a { padding: 0.85rem 0; font-size: 1.15rem; color: var(--star); border-bottom: 1px solid var(--line); }
   .nav .nav-cta { margin-top: 1rem; text-align: center; border: 0; }
   .bar { background: rgba(11, 11, 16, 0.86); backdrop-filter: blur(12px); }
-  .hero { min-height: 0; padding-block: 7rem 3.5rem; }
+  .hero { min-height: 100vh; min-height: 100lvh; padding-block: 7rem 3.5rem; }
   .hero-in { grid-template-columns: 1fr; }
   .hero-emblem { display: none; }
   .feature-art img { aspect-ratio: 2.1; object-fit: cover; }
