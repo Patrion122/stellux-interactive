@@ -7,14 +7,38 @@
   <meta name="robots" content="noindex" />
   <link rel="canonical" href="https://stelluxinteractive.com/" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
-  <link rel="stylesheet" href="/css/style.css?v=20261012e" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="preload" href="/assets/fonts/cabinet-grotesk-800.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/satoshi-400.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/css/home.css?v=20261213c" />
 </head>
 <body>
-  <main class="section" id="top" style="min-height: 70svh; display: flex; flex-direction: column; justify-content: center; text-align: center;">
-    <span class="section-tag">404</span>
-    <h1 style="font-size: clamp(2rem, 5vw, 3rem); letter-spacing: -0.04em; margin: 0.5rem 0 1rem;">This page drifted off the map.</h1>
-    <p class="section-desc" style="margin: 0 auto 1.75rem;">The URL doesn’t exist. Head back to the studio site.</p>
-    <p><a class="btn btn-primary" href="/">Back to Stellux Interactive</a></p>
+  <header class="bar is-solid">
+    <div class="wrap bar-in">
+      <a class="brand" href="/" aria-label="Stellux Interactive home">
+        <img src="/assets/icons/stellux-planet.png" alt="" width="42" height="25" />
+        <span>Stellux Interactive</span>
+      </a>
+      <a class="bar-link" href="/">← Back to site</a>
+    </div>
+  </header>
+
+  <main id="top" class="wrap notfound">
+    <p class="notfound-code" aria-hidden="true">404</p>
+    <h1>This page drifted off the map.</h1>
+    <p class="notfound-lead">The address doesn’t exist, or it moved. Head back to the studio site.</p>
+    <a class="btn btn-light" href="/">Back to Stellux Interactive</a>
   </main>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <p>© <span id="year"></span> Stellux Interactive s.r.o.</p>
+      <p><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>

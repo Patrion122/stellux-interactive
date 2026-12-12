@@ -186,6 +186,15 @@ em { font-style: italic; }
 .legal p a, .legal li a { color: var(--star); text-decoration: underline; text-decoration-color: rgba(242, 237, 229, 0.35); text-underline-offset: 3px; transition: text-decoration-color 0.2s; }
 .legal p a:hover, .legal li a:hover { text-decoration-color: var(--star); }
 .legal code { font-size: 0.88em; padding: 0.1em 0.35em; border-radius: 5px; background: var(--night-2); color: var(--star); overflow-wrap: anywhere; }
+/* ── 404 ── */
+.notfound { min-height: calc(100svh - 5rem); display: flex; flex-direction: column; justify-content: center; padding-block: 7rem 4rem; }
+.notfound-code { font-family: var(--display); font-weight: 800; font-size: clamp(6rem, 22vw, 13rem); line-height: 0.8; letter-spacing: -0.05em; color: var(--star-3); opacity: 0.45; }
+.notfound h1 { margin-top: 1.5rem; max-width: 14ch; font-size: clamp(2.4rem, 6vw, 4.2rem); line-height: 0.95; letter-spacing: -0.035em; }
+.notfound-lead { margin-top: 1.25rem; max-width: 30rem; font-size: 1.1rem; color: var(--star-2); }
+.notfound .btn { align-self: flex-start; margin-top: 2rem; }
+.btn-light { background: var(--star); color: var(--ink); }
+.btn-light:hover { background: #fff; }
+.btn-light:active { transform: scale(0.98); }
 .legal-note { margin-top: 3rem !important; padding-top: 1.5rem; border-top: 1px solid var(--line); color: var(--star-3) !important; font-size: 0.9rem; }
 
 /* ── Lightbox ── */
